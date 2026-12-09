@@ -283,3 +283,10 @@ En dehors de la musique, le même outil cadence n'importe quelle activité rép�
 - **Hors ligne** : le fichier `Metronome.html` fonctionne sans connexion, seules les polices d'écran sont remplacées par celles du système.
 - **Réglages séparés** : la page en ligne et le fichier, ou deux navigateurs, gardent chacun leurs propres réglages et grooves 808.
 - **Sons** : tout est synthétisé en direct, aucun échantillon enregistré ; le rendu reste celui d'un instrument d'étude.
+
+## Crédits
+
+- **Polices** : [Big Shoulders Display](https://fonts.google.com/specimen/Big+Shoulders+Display) et [Archivo](https://fonts.google.com/specimen/Archivo), chargées depuis Google Fonts, sous licence SIL Open Font License.
+- **Sons** : tous synthétisés dans le navigateur (Web Audio), sans échantillon externe.
+- **Rythmes** : les claves, tumbaos et autres motifs sont des rythmes traditionnels du domaine commun.
+- **Développement** : Thierry, avec l'aide de Claude (Anthropic).
