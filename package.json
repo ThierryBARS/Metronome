@@ -1,0 +1,27 @@
+{
+  "name": "metronome",
+  "version": "1.0.0",
+  "description": "Dec 8, 2026 · @Thierry",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThierryBARS/Metronome.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ThierryBARS/Metronome/issues"
+  },
+  "homepage": "https://github.com/ThierryBARS/Metronome#readme",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  }
+}
